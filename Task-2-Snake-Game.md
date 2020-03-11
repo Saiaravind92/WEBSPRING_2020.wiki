@@ -20,27 +20,27 @@ APPROACHES/METHODS:
 2.When we open local host 4200 we can view web application of the game.On this page start button and best score of the previous games will be present.
 
 3.When we click on the start button on the next page different game modes will be displayed based on the Boolean value where user can select any mode.
- 
+ ![2](https://github.com/AravindReddy5076/WEBSPRING_2020/blob/master/LAB-1/Task-2%20Snake%20Game/Source%20code/Snake%20game%20Screenshots/key%20events%20code.png)
 
 4.Whenever the user contact with the fruit the score will be incremented and stored.
  
-
+![3](https://github.com/AravindReddy5076/WEBSPRING_2020/blob/master/LAB-1/Task-2%20Snake%20Game/Source%20code/Snake%20game%20Screenshots/no%20walls%20code.png)
 5.The position of the fruit will be determined by random number function.
- 
+ ![4](https://github.com/AravindReddy5076/WEBSPRING_2020/tree/master/LAB-1/Task-2%20Snake%20Game/Source%20code/Snake%20game%20Screenshots)
 
 6.this is the game over code for the snake game whenever if hits the wall or obstacle or itself.
 
- 
+ ![5](https://github.com/AravindReddy5076/WEBSPRING_2020/blob/master/LAB-1/Task-2%20Snake%20Game/Source%20code/Snake%20game%20Screenshots/gameover%20code.png)
 
 7.The best score of all games will be stored and compared with other scores if the score is higher than the best score then it will be automatically updated.
  
-
+![5](https://github.com/AravindReddy5076/WEBSPRING_2020/blob/master/LAB-1/Task-2%20Snake%20Game/Source%20code/Snake%20game%20Screenshots/score%20storage%20service.png)
 
 WORKFLOW:
 
 1.This is the UI of the game.
  
-
+![6](https://github.com/AravindReddy5076/WEBSPRING_2020/blob/master/LAB-1/Task-2%20Snake%20Game/Source%20code/Snake%20game%20Screenshots/snake%20game.png)
 2.Different game modes:
  
 3.This is the web page after game has started with fruit and snake.
