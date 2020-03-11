@@ -21,15 +21,12 @@ Task 3: Google Knowledge Graph Search API
 
 iii.We have to develop code for the results in which the search term related information should be displayed.
                  
- ![4](LAB-1/Google-Api/screenshots/Capture4.PNG)
- 
-                 
-  ![5](LAB-1/Google-Api/screenshots/Capture5.PNG)
-
+ ![4](https://github.com/AravindReddy5076/WEBSPRING_2020/blob/master/LAB-1/Google-Api/screenshots/Capture4.PNG)
+![5](https://github.com/AravindReddy5076/WEBSPRING_2020/blob/master/LAB-1/Google-Api/screenshots/Capture5.PNG)
 4.WorkFlow:
           i.The customer types the notable entity in the search bar and clicks the button.
            
- ![6](LAB-1/Google-Api/screenshots/Capture6.PNG)
+![6](https://github.com/AravindReddy5076/WEBSPRING_2020/blob/master/LAB-1/Google-Api/screenshots/Capture6.PNG)
               
    
 5.Conclusion:
