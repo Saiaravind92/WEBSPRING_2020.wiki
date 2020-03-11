@@ -7,15 +7,15 @@ Task 3: Google Knowledge Graph Search API
 3) Approaches:
              i.We must create name of the task.
                 
- ![1](LAB-1/Google-Api/screenshots/Capture1.PNG)
+![1](https://github.com/AravindReddy5076/WEBSPRING_2020/blob/master/LAB-1/Google-Api/screenshots/Capture1.PNG)
                    
                       
 
              ii.We have to create the search bar.
                   
-![2](LAB-1/Google-Api/screenshots/Capture2.PNG)
+![2](https://github.com/AravindReddy5076/WEBSPRING_2020/blob/master/LAB-1/Google-Api/screenshots/Capture2.PNG)
                 
-  ![3](LAB-1/Google-Api/screenshots/Capture3.PNG)
+![3](https://github.com/AravindReddy5076/WEBSPRING_2020/blob/master/LAB-1/Google-Api/screenshots/Capture3.PNG)
             
  
 
