@@ -75,4 +75,7 @@ Another web page is created where all recent enrollments can be seen.
 Following is the snippet of the web page where all subject enrollments can be seen.
 
 ![](https://github.com/pravalhika13/progweb/blob/master/LAB1/Documentation/all%20enrollments.PNG?raw=true)
+
+Links:
+https://github.com/AravindReddy5076/WEBSPRING_2020/tree/master/LAB-1/MOOC
  
