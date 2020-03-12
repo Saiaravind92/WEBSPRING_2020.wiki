@@ -44,20 +44,21 @@ WORKFLOW:
 2.Different game modes:
  
 3.This is the web page after game has started with fruit and snake.
- 
+ ![7](https://github.com/AravindReddy5076/WEBSPRING_2020/blob/master/LAB-1/Task-2%20Snake%20Game/Source%20code/Snake%20game%20Screenshots/snake%20start%20page.png)
 
 4.This is the page for obstacle mode.
  
-
+![7](https://github.com/AravindReddy5076/WEBSPRING_2020/blob/master/LAB-1/Task-2%20Snake%20Game/Source%20code/Snake%20game%20Screenshots/options%20page.png)
 5.Score will be incremented each time when snake collects fruit.
 
  
 6.This is the game over page:
  
 7.Current score will be compared with previous best score. If current score is higher than the best score then the best score will be updated.
+![8](https://github.com/AravindReddy5076/WEBSPRING_2020/blob/master/LAB-1/Task-2%20Snake%20Game/Source%20code/Snake%20game%20Screenshots/score%20card.png)
 CONCLUSION:
 
 By doing this task I gained knowledge about angular and how to develop a snake game.
 
 LINKS:
-Source code:
+Source code:https://github.com/AravindReddy5076/WEBSPRING_2020/tree/master/LAB-1/Task-2%20Snake%20Game/Source%20code
