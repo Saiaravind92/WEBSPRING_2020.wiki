@@ -15,6 +15,10 @@ Contactactivity.java:
 
 
  ![4](https://github.com/AravindReddy5076/WEBSPRING_2020/blob/master/LAB-2/Screenshots/WhatsApp%20Image%202020-05-15%20at%204.32.55%20PM.jpeg)
+
+
+
+
 Edit account:
 
 
