@@ -4,7 +4,7 @@ Registration:
 
 User needs to get registered first to login to the application. After user gets registered his credentials will be stored and these details are needed for the user during the time of login.
  
-
+![1](https://github.com/AravindReddy5076/WEBSPRING_2020/blob/master/LAB-2/Screenshots/WhatsApp%20Image%202020-05-15%20at%204.31.52%20PM.jpeg)
 
 
 
