@@ -18,8 +18,16 @@ GOALS AND OBJECTIVES:
 
 
   (v)Working screens:
+    
+       ![1](https://github.com/AravindReddy5076/WEBSPRING_2020/blob/master/Shoppingcart/untitled1/Screenshots/WhatsApp%20Image%202020-05-15%20at%205.16.05%20PM.jpeg)
  
+![2](https://github.com/AravindReddy5076/WEBSPRING_2020/blob/master/Shoppingcart/untitled1/Screenshots/WhatsApp%20Image%202020-05-15%20at%205.16.06%20PM%20(1).jpeg)
  
+![4](https://github.com/AravindReddy5076/WEBSPRING_2020/blob/master/Shoppingcart/untitled1/Screenshots/WhatsApp%20Image%202020-05-15%20at%205.16.06%20PM%20(2).jpeg)
+
+![5](https://github.com/AravindReddy5076/WEBSPRING_2020/blob/master/Shoppingcart/untitled1/Screenshots/WhatsApp%20Image%202020-05-15%20at%205.16.07%20PM%20(1).jpeg)
+
+
  
  
  
